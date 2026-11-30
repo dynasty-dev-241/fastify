@@ -71,14 +71,18 @@ When developers use Fastify at full power in production, they rely on three main
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com<your-repo-name>.git
-   cd <your-repo-name>
+   git clone https://github.com/dynasty-dev-241
+   cd learning-fastify
 
-2. Install dependencies
+2. Check-in into any of the projects you want to run, for example, project-1
+    ```bash
+    cd project-1-webserver-with-fastify
+
+3. Install dependencies
     ```bash
     bun install
 
-3. Start the server
+4. Start the server
     ```bash
     bun run index.js
 
