@@ -1,0 +1,14 @@
+GET http://localhost:3000/notes
+
+# GET 
+###
+GET http://localhost:3000/notes/1
+
+###
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+    "title": "MY NOTE TITLE",
+    "content": "The content is XYZ"
+}
